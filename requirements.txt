@@ -1,0 +1,8 @@
+# Part 2 — pinned dependencies for reproducibility.
+# Stable version ranges so the analysis runs on any recent scientific-Python
+# environment. Everything else used (pathlib, __future__) is standard library.
+pandas>=2.0,<3.1
+numpy>=1.24,<3.0
+scipy>=1.10,<2.0
+seaborn>=0.12,<0.14
+matplotlib>=3.7,<4.0
